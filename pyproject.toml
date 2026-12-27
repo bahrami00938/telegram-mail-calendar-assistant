@@ -1,7 +1,7 @@
 [project]
-name = "gmail-job-assistant"
+name = "telegram-mail-calendar-assistant"
 version = "0.1.0"
-description = "Telegram assistant for Gmail, Google Calendar and job tracking"
+description = "Telegram assistant for Gmail and Google Calendar"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
@@ -12,7 +12,6 @@ dependencies = [
     "openai>=3.43.0",
     "python-dotenv>=1.2.4",
     "python-telegram-bot>=22.8",
-    "streamlit>=1.66.0",
 ]
 
 [build-system]
