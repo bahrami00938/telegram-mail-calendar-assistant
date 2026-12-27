@@ -1,4 +1,4 @@
-# Mail & Calendar Assistant
+# Telegram Mail & Calendar Assistant
 
 دستیار شخصی مبتنی بر تلگرام برای جست‌وجو و خواندن ایمیل‌های Gmail، بررسی زمان‌های خالی Google Calendar و آماده‌کردن جلسه. این پروژه همچنین ابزار محلی ساده‌ای برای ثبت و بررسی آگهی‌های شغلی دارد.
 
@@ -20,8 +20,8 @@
 ## نصب و راه‌اندازی
 
 ```bash
-git clone https://github.com/bahrami00938/mail-calendar-assistant.git
-cd mail-calendar-assistant
+git clone https://github.com/bahrami00938/telegram-mail-calendar-assistant.git
+cd telegram-mail-calendar-assistant
 uv sync
 ```
 
